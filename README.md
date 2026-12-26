@@ -40,7 +40,7 @@ Essa é a parte que mais me ajuda no dia a dia: comparar os meses para descobrir
 ### Ranking de Gastos
 Visão geral anonimizada do painel em Power BI, com total conciliado de **R$ 37.181,00** e agrupamento por categorias para portfólio.
 
-![Dashboard Ranking de Gastos](fotos/6-ranking.png) 
+![Dashboard Ranking de Gastos](imagens/6-ranking.png) 
 
 ### Insights — Onde está o furo?
 - **Mercado/Padaria (furo principal):** R$ 10.517,88 — maior gasto variável e principal alvo de corte.

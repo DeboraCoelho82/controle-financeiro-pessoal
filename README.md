@@ -1,5 +1,4 @@
 # Controle Financeiro Pessoal
-![Capa Controle Financeiro Pessoal](imagens/00-capa.jpg)
 
 Criei esse projeto numa fase da minha vida em que tudo virou de ponta cabeça e eu, sem respaldo nenhum, senti a necessidade de organizar as minhas finanças. Há muito tempo atrás eu anotava tudo em um caderno, mas chegou o momento de profissionalizar: sair do papel, separar o que é entrada e saída (inclusive o que envolve pensão) e transformar essa necessidade em análise de dados.
 
